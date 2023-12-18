@@ -51,4 +51,10 @@ Check the electrical specification details in the below document (page 44 and 45
 https://www.nxp.com/docs/en/user-guide/UM10204.pdf
 
 
+So basically 0 clock-cycles means, after finishing the 9th clock cycle, I can release the SCL line and drive the SDA to logic 0 immediately?
 
+Yes, that is correct. In Fast Mode Plus, the bus master can release the SCL line and generate the stop condition as early as 0-1 clock cycle after the 9th clock cycle. This means that the bus master can release the SCL line and drive the SDA to logic 0 immediately following the 9th clock cycle.
+
+ This ability to generate the stop condition quickly is made possible by the high SCL frequency of 1 MHz in Fast Mode Plus. With a clock frequency this high, the bus master can release the SCL line and drive the SDA to logic 0 in a very short amount of time, even within the same clock cycle.
+
+ This ability to release the SCL line and generate the stop condition quickly is an important feature of Fast Mode Plus, as it allows the bus master to minimize the time it takes to complete an I2C transaction. This, in turn, can help to improve the overall throughput of the I2C bus.
