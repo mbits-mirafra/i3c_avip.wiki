@@ -45,4 +45,10 @@ As you can see, the stop condition can occur as early as 0-25 µs after the 9th 
  This ability to generate the stop condition quickly is a key feature of Fast Mode Plus, which is designed to meet the demands of high-speed I2C applications.
 
 
+![Todo Journal-216](https://github.com/mbits-mirafra/i3c_avip/assets/15922511/3f5c0c4c-1bc0-4363-8108-cd5ef2f0d96c)
+
+Check the electrical specification details in the below document (page 44 and 45)
+https://www.nxp.com/docs/en/user-guide/UM10204.pdf
+
+
 
