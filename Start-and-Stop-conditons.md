@@ -18,3 +18,31 @@ This depends on the I2C protocol mode. In standard mode, the stop condition is t
 
 | Ultra fast mode | 0-0.5 |
 
+
+In the Fast Mode Plus protocol, the stop condition can be generated 0-1 clock cycle after the 9th clock cycle. This means that the bus master can release the SCL line and generate the stop condition very quickly, without waiting for the full clock cycle to expire. This is possible because the SCL frequency in Fast Mode Plus is 1 MHz, which is much faster than the 400 kHz frequency in Fast Mode.
+
+ This ability to generate the stop condition quickly is important for optimizing the performance of I2C transactions in Fast Mode Plus. By minimizing the time it takes to complete a transaction, the bus master can increase the overall throughput of the I2C bus.
+
+ Here is a table summarizing the timing of the stop condition in Fast Mode Plus:
+
+
+Event | Time (µs)
+
+-- | --
+
+Start condition | 100
+
+9th clock | 225
+
+Release SCL | 0-25
+
+Stop condition | 0-100
+
+End of transaction | 125-150
+
+As you can see, the stop condition can occur as early as 0-25 µs after the 9th clock cycle. This is significantly faster than the 3-4 clock cycles required in Standard Mode and the 1-2 clock cycles required in Fast Mode.
+
+ This ability to generate the stop condition quickly is a key feature of Fast Mode Plus, which is designed to meet the demands of high-speed I2C applications.
+
+
+
