@@ -1,4 +1,4 @@
-After the 9th clock cycle, how many clock cycles are generated before the STOP condition 
+After the 9th clock cycle, how many clock cycles are generated before the STOP condition?
 
 This depends on the I2C protocol mode. In standard mode, the stop condition is typically generated 3-4 clock cycles after the 9th clock cycle. In fast mode, the stop condition may be generated as early as 1 clock cycle after the 9th clock cycle. In fast mode plus, the stop condition can occur 0-1 clock cycle after the 9th clock cycle. In ultra fast mode, the stop condition can occur 0-0.5 clock cycle after the 9th clock cycle.
 
